@@ -42,7 +42,7 @@ OpenWeatherMap API
 
 1. Clone this repository:
 
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/manojmanvy/weather-app-using-API.git
 cd weather-app
 
 
@@ -120,5 +120,6 @@ What is the role of an API key?
 Add 5-day forecast feature
 
 Create a GUI using Tkinter/Flask
+
 
 Support multiple units (Celsius, Fahrenheit, Kelvin)
